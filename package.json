@@ -30,6 +30,9 @@
     "README.md"
   ],
   "scripts": {
+    "build": "echo \"No bundling needed - components are already modular\"",
+    "build:minify": "node scripts/build-minified.js",
+    "build:all": "npm run build:minify",
     "test": "echo \"Tests coming soon\" && exit 0"
   },
   "keywords": [
@@ -63,6 +66,7 @@
     "@larcjs/core": "^1.1.0"
   },
   "devDependencies": {
-    "@playwright/test": "^1.55.1"
+    "@playwright/test": "^1.55.1",
+    "esbuild": "^0.27.1"
   }
 }

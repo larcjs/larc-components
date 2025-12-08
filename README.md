@@ -33,18 +33,21 @@ Total (before your code):   512-742 KB
 
 **LARC Approach:**
 ```
-PAN Core Bus:               5 KB
-Components (on-demand):     2-10 KB each
-Only load what you use:     30-100 KB typical
+PAN Core Lite:              9 KB minified (3 KB gzipped) ⭐
+Components (on-demand):     ~7 KB each minified (~2 KB gzipped)
+57 components total:        396 KB minified (110 KB gzipped)
+Only load what you use:     9-100 KB typical (core-lite + components needed)
 ────────────────────────────────────
-Savings:                    60-85% smaller
+Savings:                    80-95% smaller
 ```
+
+**Note:** Using [@larcjs/core-lite](../../packages/core-lite) instead of full @larcjs/core saves an additional 31KB!
 
 **Real Example:**
 A dashboard with sidebar, header, data table, charts, and modals:
 - React + MUI: ~650 KB
-- LARC Components: ~80 KB
-- **Result: 87% smaller bundle**
+- LARC Components: ~65 KB (core-lite + 8 components)
+- **Result: 90% smaller bundle**
 
 ## Installation
 
